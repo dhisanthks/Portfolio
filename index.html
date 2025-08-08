@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - K S Dhisanth</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #111827;
+      min-height: 100vh;
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, #10b981 0%, #3b82f6 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .card-hover {
+      transition: all 0.3s ease;
+      border-left: 3px solid transparent;
+    }
+    .card-hover:hover {
+      transform: translateY(-5px);
+      border-left: 3px solid #10b981;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+    }
+    .section-divider {
+      position: relative;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(16, 185, 129, 0.5), transparent);
+    }
+    .table-row-hover:hover {
+      background-color: rgba(16, 185, 129, 0.05);
+    }
+    .figma-link {
+      transition: all 0.3s ease;
+    }
+    .figma-link:hover {
+      transform: translateX(3px);
+    }
+  </style>
+</head>
+<body class="text-gray-300">
+
+  <div class="min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="py-8 px-6 bg-gray-900 bg-opacity-80 backdrop-blur-sm border-b border-gray-800">
+      <div class="max-w-6xl mx-auto">
+        <h1 class="text-4xl font-bold text-center">
+          <span class="gradient-text">K S Dhisanth</span>
+        </h1>
+        <p class="text-center mt-2 text-gray-400">MM23B043 | BTech in Metallurgy and Material Science | IIT Madras</p>
+      </div>
+    </header>
+
+    <main class="flex-grow px-6 py-8">
+      <div class="max-w-6xl mx-auto">
+        <!-- Education Section -->
+        <section class="mb-12">
+          <h2 class="text-2xl font-semibold mb-6 flex items-center">
+            <span class="gradient-text">Education</span>
+            <span class="section-divider flex-grow ml-4"></span>
+          </h2>
+          
+          <div class="overflow-hidden rounded-xl border border-gray-800 shadow-lg">
+            <table class="min-w-full divide-y divide-gray-800">
+              <thead class="bg-gray-800">
+                <tr>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Program</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Institute</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">% / CGPA</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Year</th>
+                </tr>
+              </thead>
+              <tbody class="bg-gray-900 divide-y divide-gray-800">
+                <tr class="table-row-hover">
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="font-medium text-gray-100">BTech in Metallurgy and Material Science</div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-gray-400">Indian Institute of Technology, Madras</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-green-400 font-semibold">8.47</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-gray-400">2027</td>
+                </tr>
+                <tr class="table-row-hover">
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="font-medium text-gray-100">XII (CBSE)</div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-gray-400">Sri Chaitanya School, Coimbatore</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-green-400 font-semibold">92.8%</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-gray-400">2023</td>
+                </tr>
+                <tr class="table-row-hover">
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="font-medium text-gray-100">X (CBSE)</div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-gray-400">The BVB School, Erode</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-green-400 font-semibold">97%</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-gray-400">2021</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Professional Experience -->
+        <section class="mb-12">
+          <h2 class="text-2xl font-semibold mb-6 flex items-center">
+            <span class="gradient-text">Professional Experience & Projects</span>
+            <span class="section-divider flex-grow ml-4"></span>
+          </h2>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-gray-800 rounded-xl p-6 card-hover border border-gray-700">
+              <div class="flex items-center mb-3">
+                <div class="w-3 h-3 rounded-full bg-green-500 mr-2"></div>
+                <h3 class="text-lg font-bold text-gray-100">Team Manager TakeIITLite</h3>
+              </div>
+              <ul class="space-y-2 text-gray-400">
+                <li class="flex items-start">
+                  <span class="text-green-500 mr-2">•</span>
+                  <span>Conducted in-depth market analysis and researched effective ways to make the business model more profitable</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-green-500 mr-2">•</span>
+                  <span>Collaborated with leadership to shape key operational decisions and strategically optimize mentoring processes</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-green-500 mr-2">•</span>
+                  <span>Oversaw delegation and performance tracking across a 30+ member team, improving efficiency and engagement</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-gray-800 rounded-xl p-6 card-hover border border-gray-700">
+              <div class="flex items-center mb-3">
+                <div class="w-3 h-3 rounded-full bg-green-500 mr-2"></div>
+                <h3 class="text-lg font-bold text-gray-100">Real Time Dynamic Shortest Path Computation</h3>
+              </div>
+              <ul class="space-y-2 text-gray-400">
+                <li class="flex items-start">
+                  <span class="text-green-500 mr-2">•</span>
+                  <span>Built a dynamic undirected weighted graph supporting edge insertions, deletions and weight updates in real time</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-green-500 mr-2">•</span>
+                  <span>Integrated incremental Dijkstra's algorithm to efficiently update shortest path trees with minimal recomputation</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-green-500 mr-2">•</span>
+                  <span>Developed an interactive command-line interface for managing graph changes and querying shortest paths</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-gray-800 rounded-xl p-6 card-hover border border-gray-700">
+              <div class="flex items-center mb-3">
+                <div class="w-3 h-3 rounded-full bg-green-500 mr-2"></div>
+                <h3 class="text-lg font-bold text-gray-100">Huffman Encoder-Decoder</h3>
+              </div>
+              <ul class="space-y-2 text-gray-400">
+                <li class="flex items-start">
+                  <span class="text-green-500 mr-2">•</span>
+                  <span>Developed C++ modules for Huffman-based file compression, including tree building and symbol encoding logic</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-green-500 mr-2">•</span>
+                  <span>Leveraged smart pointers for robust memory management and streamlined resource handling, ensuring safety</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-green-500 mr-2">•</span>
+                  <span>Designed a custom binary tree serialization format using preorder traversal with markers, ensuring reversibility</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-gray-800 rounded-xl p-6 card-hover border border-gray-700">
+              <div class="flex items-center mb-3">
+                <div class="w-3 h-3 rounded-full bg-green-500 mr-2"></div>
+                <h3 class="text-lg font-bold text-gray-100">Discounted Cash Flow Modelling</h3>
+              </div>
+              <ul class="space-y-2 text-gray-400">
+                <li class="flex items-start">
+                  <span class="text-green-500 mr-2">•</span>
+                  <span>Built a DCF model to estimate a firm valuation by forecasting cash flows and discounting using WACC assumption</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-green-500 mr-2">•</span>
+                  <span>Interpreted model outputs to assess investment decisions and enhance understanding of valuation strategies</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Figma Projects Section -->
+            <div class="bg-gray-800 rounded-xl p-6 card-hover border-gray-700 min-w-4xl">
+              <div class="flex items-center mb-3 w-full">
+                <div class="w-3 h-3 rounded-full bg-green-500 mr-2"></div>
+                <h3 class="text-lg font-bold text-gray-100">Figma Design Projects</h3>
+              </div>
+              <div class="mt-4 space-y-4">
+                <div class="flex items-start">
+                  <span class="text-green-500 mt-1 mr-2"><i class="fas fa-link"></i></span>
+                  <div>
+                    <a href="https://www.figma.com/proto/HOgak7qozqocEiHPzNPbM6/Untitled?node-id=1-17&t=7avFJvgOCYPBbo5G-1" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="figma-link text-green-400 hover:text-green-300 flex items-center">
+                      <span>Figma Project 1</span>
+                      <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+                    </a>
+                    <p class="text-gray-400 text-sm mt-1">Food Delivery App Design</p>
+                  </div>
+                </div>
+                <div class="flex items-start">
+                  <span class="text-green-500 mt-1 mr-2"><i class="fas fa-link"></i></span>
+                  <div>
+                    <a href="https://www.figma.com/proto/DgjvLtWgbDfT9bAhTktdda/Untitled?node-id=1-25&t=QmZdpRB2qnRu9VvI-1" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="figma-link text-green-400 hover:text-green-300 flex items-center">
+                      <span>Figma Project 2</span>
+                      <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+                    </a>
+                    <p class="text-gray-400 text-sm mt-1">TRACO: Campus Event & Schedule Dashboard</p>
+                  </div>
+                </div>
+                <div class="flex items-start">
+                  <span class="text-green-500 mt-1 mr-2"><i class="fas fa-link"></i></span>
+                  <div>
+                    <a href="https://www.figma.com/proto/yX9B4OJSytpgmJMt6xcSMt/Netflix-V1?node-id=3-2&t=47jnRHjTeFTY2eVY-1 " 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="figma-link text-green-400 hover:text-green-300 flex items-center">
+                      <span>Figma Project 3</span>
+                      <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+                    </a>
+                    <p class="text-gray-400 text-sm mt-1">Netflix home page</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Positions of Responsibility -->
+        <section>
+          <h2 class="text-2xl font-semibold mb-6 flex items-center">
+            <span class="gradient-text">Positions of Responsibility</span>
+            <span class="section-divider flex-grow ml-4"></span>
+          </h2>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-gray-800 rounded-xl p-6 card-hover border border-gray-700">
+              <div class="flex items-center mb-3">
+                <div class="w-3 h-3 rounded-full bg-blue-500 mr-2"></div>
+                <h3 class="text-lg font-bold text-gray-100">3D Printing Club – CFI</h3>
+              </div>
+              <p class="text-sm text-gray-500 mb-3"><span class="font-medium text-blue-400">Head (Apr '25 – Present)</span></p>
+              <ul class="space-y-2 text-gray-400">
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Overseeing club logistics, project timelines and internal reviews diligently to ensure consistent technical progress</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Managing a budget exceeding ₹4 Lakhs, efficiently handling procurement, allocation, multiple projects and events</span>
+                </li>
+              </ul>
+              <p class="text-sm text-gray-500 mb-3"><span class="font-medium text-blue-400">Coordinator (Apr '24 – Present)</span></p>
+              <ul class="space-y-2 text-gray-400">
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Led workshops and technical sessions to upskill over 100 students in FDM printing, CAD, and slicing techniques</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Oversaw Concrete 3DP project with primary focus on cost reduction and enhanced material performance testing</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-gray-800 rounded-xl p-6 card-hover border border-gray-700">
+              <div class="flex items-center mb-3">
+                <div class="w-3 h-3 rounded-full bg-blue-500 mr-2"></div>
+                <h3 class="text-lg font-bold text-gray-100">Ignite, E&W – Shaastra</h3>
+              </div>
+              <p class="text-sm text-gray-500 mb-3"><span class="font-medium text-blue-400">Head (Apr '25 – Present)</span></p>
+              <ul class="space-y-2 text-gray-400">
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Managing event budgets, logistics, and operations to ensure smooth delivery of sessions both on and off campus</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Ideating and curating impact-driven, engaging and competitive events for school and college students across India</span>
+                </li>
+              </ul>
+              <p class="text-sm text-gray-500 mb-3"><span class="font-medium text-blue-400">Coordinator (Apr '24 – Present)</span></p>
+              <ul class="space-y-2 text-gray-400">
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Handled event logistics, including scheduling, materials procurement, budgeting and execution of multiple events</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Managed and coordinated a team of volunteers ensuring smooth on-ground operations during events and sessions</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-gray-800 rounded-xl p-6 card-hover border border-gray-700">
+              <div class="flex items-center mb-3">
+                <div class="w-3 h-3 rounded-full bg-blue-500 mr-2"></div>
+                <h3 class="text-lg font-bold text-gray-100">Avishkar Hyperloop – CFI</h3>
+              </div>
+              <p class="text-sm text-gray-500 mb-3"><span class="font-medium text-blue-400">Team Member (Aug '24 – Present)</span></p>
+              <ul class="space-y-2 text-gray-400">
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Supported the seamless functional integration of infrastructure with the overall Hyperloop pod and tube systems</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Designed 3D mechanical models, performed simulations, and executed testing procedures for enclosure systems</span>
+                </li>
+              </ul>
+            </div>
+                 <div class="bg-gray-800 rounded-xl p-6 card-hover border border-gray-700">
+              <div class="flex items-center mb-3">
+                <div class="w-3 h-3 rounded-full bg-blue-500 mr-2"></div>
+                <h3 class="text-lg font-bold text-gray-100">Amalgum WebOps manager</h3>
+              </div>
+              <p class="text-sm text-gray-500 mb-3"><span class="font-medium text-blue-400">Team Manager (Aug '24 – Present)</span></p>
+              <ul class="space-y-2 text-gray-400">
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Contributed to the ideation, planning, and design of Metsa the departmental fest of Metallurgy dept</span>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-blue-500 mr-2">•</span>
+                  <span>Contributed to the design, development, and ongoing maintenance of the official METSA official website</span>
+                </li>
+              </ul>
+            </div>
+            
+          </div>
+        </section>
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>
